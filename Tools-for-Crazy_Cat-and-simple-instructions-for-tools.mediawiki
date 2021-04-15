@@ -1,5 +1,10 @@
 Welcome to the Crazy_Cat wiki!
-Eslint:  https://eslint.org/docs/user-guide/getting-started 
+Getting Started with ESLint
+ESLint is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code, with the goal of making code more consistent and avoiding bugs. In many ways, it is similar to JSLint and JSHint with a few exceptions:
+
+ESLint uses Espree for JavaScript parsing.
+ESLint uses an AST to evaluate patterns in code.
+ESLint is completely pluggable, every single rule is a plugin and you can add more at runtime.
 Installation and Usage
 Prerequisites: Node.js (^10.12.0, or >=12.0.0) built with SSL support. (If you are using an official Node.js distribution, SSL is always built in.)
 
@@ -19,13 +24,13 @@ $ npx eslint --init
 $ yarn run eslint --init
 Note: --init assumes you have a package.json file already. If you don't, make sure to run npm init or yarn init beforehand.
 
-**### ## **### After that, you can run ESLint on any file or directory like this:****
+After that, you can run ESLint on any file or directory like this:
 
-**### ## **$ npx eslint yourfile.js****
+$ npx eslint yourfile.js
 
-**### ## **# or****
+# or
 
-**### ## **$ yarn run eslint yourfile.js****
+$ yarn run eslint yourfile.js
 It is also possible to install ESLint globally rather than locally (using npm install eslint --global). However, this is not recommended, and any plugins or shareable configs that you use must be installed locally in either case.
 
 Configuration
@@ -53,4 +58,9 @@ Your .eslintrc.{js,yml,json} configuration file will also include the line:
 }
 Because of this line, all of the rules marked "" on the rules page will be turned on. Alternatively, you can use configurations that others have created by searching for "eslint-config" on npmjs.com. ESLint will not lint your code unless you extend from a shared configuration or explicitly turn rules on in your configuration.
 
-
+Next Steps
+Learn about advanced configuration of ESLint.
+Get familiar with the command line options.
+Explore ESLint integrations into other tools like editors, build systems, and more.
+Can't find just the right rule? Make your own custom rule.
+Make ESLint even better by contributing.
