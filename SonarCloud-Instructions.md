@@ -1,0 +1,1 @@
+Getting started. For more info (https://sonarcloud.io/documentation/getting-started/github/
