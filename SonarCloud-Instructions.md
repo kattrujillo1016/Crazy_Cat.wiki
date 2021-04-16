@@ -19,19 +19,19 @@ For more info (https://sonarcloud.io/documentation/getting-started/github/)( sou
               # You can accept the suggestion or change it manually. 
               # The interface will prevent you from changing it to an already existing key.
           ### Choose a plan - Once you have chosen a plan and clicked Create Organization your SonarCloud organization is created!
-   ## Set up your analysis
+      ## Set up your analysis
           ### Import repositories 
               # The next step is to import the projects (that is, individual Git repositories) that you want to analyze from your 
               # GitHub organization into your newly created SonarCloud organization, creating a corresponding SonarCloud project for each.
               # SonarCloud will present a list of the repositories in your GitHub organization or personal account. 
               # Select those that you want to import and analyze and click Set Up.
 ![](https://sonarcloud.io/images/embed-doc/images/getting-started-github-import.png)
-         ### Analysis methods  
+
+          ### Analysis methods  
               # For GitHub repositories, there are two analysis methods available: Automatic analysis and CI-based analysis.
               # SonarCloud will first check your imported repository to see if it qualifies for automatic analysis. 
                If it does, then the analysis will start automatically and the results will appear shortly. 
                Otherwise, proceed with CI-based analysis.
-   ## See your analysis results 
+     ## See your analysis results 
               # Once your analysis is complete, SonarCloud will display your analysis results.
-       https://sonarcloud.io/images/embed-doc/images/getting-started-results.png
 ![](https://sonarcloud.io/images/embed-doc/images/getting-started-results.png)
