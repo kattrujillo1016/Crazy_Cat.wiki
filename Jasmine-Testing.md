@@ -2,6 +2,8 @@ Jasmine is a Behavior Driven Development testing framework for JavaScript. It do
 
 Documentation & guides live here: http://jasmine.github.io For a quick start guide of Jasmine, see the beginning of http://jasmine.github.io/edge/introduction.html
 
+TO RUN TESTS: npm test
+
 For the Jasmine NPM module:
 https://github.com/jasmine/jasmine-npm
 
@@ -13,3 +15,6 @@ After installation, add the following to your HTML file:
 <script type="text/javascript" src="lib/jasmine-{#.#.#}/jasmine.js"></script>
 <script type="text/javascript" src="lib/jasmine-{#.#.#}/jasmine-html.js"></script>
 <script type="text/javascript" src="lib/jasmine-{#.#.#}/boot.js"></script>
+
+
+Referenced from https://jasmine.github.io/pages/getting_started.html
